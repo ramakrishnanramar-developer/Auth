@@ -1,0 +1,73 @@
+# Build results
+bin/
+obj/
+out/
+Debug/
+Release/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# Rider / VSCode / Visual Studio
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+logs/
+LogFiles/
+
+# Secrets
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+
+# Dotnet stuff
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+.nuget/
+packages/
+*.dll
+*.exe
+*.cache
+*.pdb
+
+# Test results
+TestResult*/
+*.coverage
+*.coveragexml
+*.testsettings
+*.trx
+
+# Entity Framework Migrations Snapshots
+Migrations/*Snapshot.cs
+
+# Publish
+*.publish.xml
+publish/
+dist/
+wwwroot/dist/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Docker
+docker-compose.override.yml
+.env
